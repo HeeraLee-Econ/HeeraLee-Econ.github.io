@@ -26,10 +26,15 @@ author:
   name             : "Heera Lee"
   pronouns         : # example: "she/her"
   bio              : "Research Associate, KIET"
+  education_school : "Sungkyunkwan University"
+  education        :
+    - "M.A. in Economics (2026)"
+    - "B.A. in Economics (2024)"
   location         :
   employer         :
   uri              : # URL
   email            : "heera1908@g.skku.edu"
+  cv               : "/files/CV_HeeraLee.pdf"
 
   # Academic websites
   academia         : # URL
