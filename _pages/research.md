@@ -8,7 +8,7 @@ author_profile: true
 ## Working Papers
 
 **Automation and Political Behavior**  
-*Advised by Jun Sung Kim.*  
+*Based on the Master's thesis.*  
 [Paper](https://heeralee-econ.github.io/WorkingPaper/Automation_and_Political_Behavior.pdf) | [Code](https://github.com/HeeraLee-Econ/Automation_Politics)
 
 Automation has unsettled labor markets across advanced economies. Causal estimates of its political consequences, however, have received comparatively less attention than its labor market effects. This paper examines the effect of automation on political behavior measured by voter turnout and conservative two-party vote share. I estimate the causal effect of robot exposure using a shift-share instrumental variable strategy that combines 1995 local industry shares with robot adoption patterns in Singapore, which serve as an exogenous source of identification. I find that greater exposure to industrial robots significantly reduces voter turnout and raises the conservative two-party vote share. These effects are concentrated in regions with higher immigrant shares. My findings provide new causal evidence on the political impact of technological change in Korea, suggesting that the economic strain of automation may be amplified where workers face additional labor market pressures.
